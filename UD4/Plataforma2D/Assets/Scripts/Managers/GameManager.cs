@@ -29,6 +29,9 @@ public class GameManager : MonoBehaviour {
     [SerializeField]
     private GameObject deadPanel; 
 
+    private int currentLevel = 1;
+    private int levelsToWin  = 2;
+
     void Awake() {
         if (Instance == null) {
             Instance = this;
@@ -95,19 +98,37 @@ public class GameManager : MonoBehaviour {
     }
 
     public void UpdateScores() {
-        scoreText.text = $"Score \n{score}";
+        scoreText.text = $"{score}";
     }
 
     public void AddPoint(int amount) {
         score += amount;
     }
     
+    public int GetCurrentLevel() {
+        return currentLevel;
+    }
+
+    public void NextLevel() {
+        if(currentLevel >= levelsToWin) { 
+            SCManager.Instance.LoadScene($"GameWon"); 
+            return;
+        }
+
+        currentLevel++;
+        SCManager.Instance.LoadScene($"Level_{currentLevel}");
+    }
+
     public void InitializeGame() {
-        FindComponents();
         score = 0;
-        UpdateScores();
-        SetGameState(GameStates.AWAIT);
+        LevelChange();
         AudioManager.Instance.PlayMusic("GameMusic");
+    }
+
+    public void LevelChange() {
+        FindComponents();
+        UpdateScores();
+        SetGameState(GameStates.PLAYING);
     }
 }
 

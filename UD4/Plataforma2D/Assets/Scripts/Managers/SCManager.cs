@@ -47,9 +47,12 @@ public class SCManager : MonoBehaviour {
             yield return null; // Wait for the next frame
         }
 
-        if (sceneName == "Game") {
+        if (sceneName == "Level_1") {
             GameManager.Instance.InitializeGame();
+        } else if(sceneName.Contains("Level_")){
+            GameManager.Instance.LevelChange();
         }
+        
         if (sceneName == "GameOver") {
             GameManager.Instance.SetGameState(GameManager.GameStates.DEAD);
         }

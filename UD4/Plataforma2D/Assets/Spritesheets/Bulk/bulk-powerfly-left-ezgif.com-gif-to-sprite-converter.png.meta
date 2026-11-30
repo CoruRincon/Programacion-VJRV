@@ -1,0 +1,782 @@
+fileFormatVersion: 2
+guid: c5fec306d5c8d4646b979b905d2847bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3131884376270647967
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_0
+  - first:
+      213: 3961896564890896166
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_1
+  - first:
+      213: -2446646162724849716
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_2
+  - first:
+      213: -9167599814828743443
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_3
+  - first:
+      213: -473048225741312287
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_4
+  - first:
+      213: -3827655346839320363
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_5
+  - first:
+      213: -5913552931042624652
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_6
+  - first:
+      213: 9216149452895637436
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_7
+  - first:
+      213: 4500842608694916570
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_8
+  - first:
+      213: -9190642394551015050
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_9
+  - first:
+      213: -3188897541593138314
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_10
+  - first:
+      213: 4172566175010560850
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_11
+  - first:
+      213: 8442623392254579844
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_12
+  - first:
+      213: -3987659856747658541
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_13
+  - first:
+      213: 8122725023204532885
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_14
+  - first:
+      213: -6803110008214894816
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_15
+  - first:
+      213: -7140802566603027591
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_16
+  - first:
+      213: -4760920658488947283
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_17
+  - first:
+      213: 5357930868605919260
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_18
+  - first:
+      213: 1137853904053052794
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_19
+  - first:
+      213: 6910627495634199809
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_20
+  - first:
+      213: 1407683445323100148
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_21
+  - first:
+      213: 3413420738028881980
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_22
+  - first:
+      213: -5397766110184895645
+    second: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 55
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dcac2d0cf4984d0800000000000000
+      internalID: -3131884376270647967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 336
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627892b4feb7bf630800000000000000
+      internalID: 3961896564890896166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 336
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc776b32744cb0ed0800000000000000
+      internalID: -2446646162724849716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_3
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 336
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4223a5a8426c080800000000000000
+      internalID: -9167599814828743443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_4
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 336
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee6f0f15256f69f0800000000000000
+      internalID: -473048225741312287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 252
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d88409edbf61eac0800000000000000
+      internalID: -3827655346839320363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 252
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bfbb8c0f6deeda0800000000000000
+      internalID: -5913552931042624652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_7
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 252
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf41c0291756ef70800000000000000
+      internalID: 9216149452895637436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_8
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 252
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5f3319184367e30800000000000000
+      internalID: 4500842608694916570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_9
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 252
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679242faf67447080800000000000000
+      internalID: -9190642394551015050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b7938d492ceb3d0800000000000000
+      internalID: -3188897541593138314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_11
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 168
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b905734dee7e930800000000000000
+      internalID: 4172566175010560850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_12
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 168
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484dcbb8e393a2570800000000000000
+      internalID: 8442623392254579844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_13
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 168
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d28871ec7cf8a8c0800000000000000
+      internalID: -3987659856747658541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_14
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 168
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59268406f57b9b070800000000000000
+      internalID: 8122725023204532885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0274270fd7f7691a0800000000000000
+      internalID: -6803110008214894816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_16
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 84
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bcd6636e5c6ec90800000000000000
+      internalID: -7140802566603027591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_17
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 84
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad82f2b2efcdedb0800000000000000
+      internalID: -4760920658488947283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_18
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 84
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c102b5accb13b5a40800000000000000
+      internalID: 5357930868605919260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_19
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 84
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75af5dd8187acf00800000000000000
+      internalID: 1137853904053052794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105e25cd71b77ef50800000000000000
+      internalID: 6910627495634199809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_21
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff6ea2a2a8198310800000000000000
+      internalID: 1407683445323100148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_22
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 0
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38c92f7318ee5f20800000000000000
+      internalID: 3413420738028881980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_23
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 0
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b89c542584715b0800000000000000
+      internalID: -5397766110184895645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d7aa973425dc1b54998ba18a90e0d845
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":102.0,"y":84.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_0: -3131884376270647967
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_1: 3961896564890896166
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_10: -3188897541593138314
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_11: 4172566175010560850
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_12: 8442623392254579844
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_13: -3987659856747658541
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_14: 8122725023204532885
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_15: -6803110008214894816
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_16: -7140802566603027591
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_17: -4760920658488947283
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_18: 5357930868605919260
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_19: 1137853904053052794
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_2: -2446646162724849716
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_20: 6910627495634199809
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_21: 1407683445323100148
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_22: 3413420738028881980
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_23: -5397766110184895645
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_3: -9167599814828743443
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_4: -473048225741312287
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_5: -3827655346839320363
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_6: -5913552931042624652
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_7: 9216149452895637436
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_8: 4500842608694916570
+      bulk-powerfly-left-ezgif.com-gif-to-sprite-converter_9: -9190642394551015050
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

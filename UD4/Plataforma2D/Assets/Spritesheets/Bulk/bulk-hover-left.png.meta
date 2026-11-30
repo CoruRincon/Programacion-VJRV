@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 3816a3abe6f282f4ea3d405cef6cc5d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3874353800011814854
+    second: bulk-hover-left_0
+  - first:
+      213: 461134219464987832
+    second: bulk-hover-left_1
+  - first:
+      213: 8103996889934463306
+    second: bulk-hover-left_2
+  - first:
+      213: -3586396780112934901
+    second: bulk-hover-left_3
+  - first:
+      213: 1538345028537456978
+    second: bulk-hover-left_4
+  - first:
+      213: -2489654443823120297
+    second: bulk-hover-left_5
+  - first:
+      213: -3171613796328873238
+    second: bulk-hover-left_6
+  - first:
+      213: 7430235834937712250
+    second: bulk-hover-left_7
+  - first:
+      213: 232053815389139338
+    second: bulk-hover-left_8
+  - first:
+      213: 8614661540374583937
+    second: bulk-hover-left_9
+  - first:
+      213: 8681619310936760778
+    second: bulk-hover-left_10
+  - first:
+      213: 1672125950804509324
+    second: bulk-hover-left_11
+  - first:
+      213: 7551817081112196795
+    second: bulk-hover-left_12
+  - first:
+      213: -9179386906745343963
+    second: bulk-hover-left_13
+  - first:
+      213: -5768424993358130638
+    second: bulk-hover-left_14
+  - first:
+      213: 75069779658152400
+    second: bulk-hover-left_15
+  - first:
+      213: 1774886384161540521
+    second: bulk-hover-left_16
+  - first:
+      213: 8346945754133157850
+    second: bulk-hover-left_17
+  - first:
+      213: -3083328416524959528
+    second: bulk-hover-left_18
+  - first:
+      213: 9043342649670473404
+    second: bulk-hover-left_19
+  - first:
+      213: 2057034476029791673
+    second: bulk-hover-left_20
+  - first:
+      213: -8412452925561661417
+    second: bulk-hover-left_21
+  - first:
+      213: -5256412429610528621
+    second: bulk-hover-left_22
+  - first:
+      213: -858846123301400053
+    second: bulk-hover-left_23
+  - first:
+      213: -2769944878376879481
+    second: bulk-hover-left_24
+  - first:
+      213: 5242418095980179237
+    second: bulk-hover-left_25
+  - first:
+      213: 3466792354801978458
+    second: bulk-hover-left_26
+  - first:
+      213: 2013999849345653396
+    second: bulk-hover-left_27
+  - first:
+      213: -7206783250569186081
+    second: bulk-hover-left_28
+  - first:
+      213: -6454439847029653599
+    second: bulk-hover-left_29
+  - first:
+      213: 1400455514643593599
+    second: bulk-hover-left_30
+  - first:
+      213: 3326716788938448032
+    second: bulk-hover-left_31
+  - first:
+      213: -8106631079372402328
+    second: bulk-hover-left_32
+  - first:
+      213: 6467508411194259971
+    second: bulk-hover-left_33
+  - first:
+      213: 4659512009706996481
+    second: bulk-hover-left_34
+  - first:
+      213: 2074616120533058285
+    second: bulk-hover-left_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 55
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bulk-hover-left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a386c100fb78b3ac0800000000000000
+      internalID: -3874353800011814854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 700
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4dcf02127466600800000000000000
+      internalID: 461134219464987832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_2
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 700
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a410a6d0c3e277070800000000000000
+      internalID: 8103996889934463306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_3
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 700
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0883c9412f8a3ec0800000000000000
+      internalID: -3586396780112934901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_4
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 700
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25996f727ac495510800000000000000
+      internalID: 1538345028537456978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750437e5978f27dd0800000000000000
+      internalID: -2489654443823120297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_6
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 600
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2e6116e0a2cf3d0800000000000000
+      internalID: -3171613796328873238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_7
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 600
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e17d2ff108d1760800000000000000
+      internalID: 7430235834937712250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_8
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 600
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a813b0337bb683300800000000000000
+      internalID: 232053815389139338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_9
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 600
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a1f3e470d6d8770800000000000000
+      internalID: 8614661540374583937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1ae8f14ce4b7870800000000000000
+      internalID: 8681619310936760778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_11
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 500
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c824a6561b5943710800000000000000
+      internalID: 1672125950804509324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_12
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 500
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb67b60cf917dc860800000000000000
+      internalID: 7551817081112196795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_13
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 500
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52072972e344c9080800000000000000
+      internalID: -9179386906745343963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_14
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 500
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232576de70072ffa0800000000000000
+      internalID: -5768424993358130638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d914ed1193ba0100800000000000000
+      internalID: 75069779658152400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_16
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 400
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a940ac33c9a1a810800000000000000
+      internalID: 1774886384161540521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_17
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 400
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7df8a70fe46d370800000000000000
+      internalID: 8346945754133157850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_18
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 400
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0892f2421d535d0800000000000000
+      internalID: -3083328416524959528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_19
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 400
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb69fb7e938608d70800000000000000
+      internalID: 9043342649670473404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdcc7215fd0c8c10800000000000000
+      internalID: 2057034476029791673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_21
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 300
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7189332a2a6f04b80800000000000000
+      internalID: -8412452925561661417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_22
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 300
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390dd14beb87d07b0800000000000000
+      internalID: -5256412429610528621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_23
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 300
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0216ef4004c414f0800000000000000
+      internalID: -858846123301400053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_24
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 300
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78afee41fcd2f89d0800000000000000
+      internalID: -2769944878376879481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f6af69b7fc0c840800000000000000
+      internalID: 5242418095980179237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_26
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 200
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c030267458c1030800000000000000
+      internalID: 3466792354801978458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_27
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 200
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a10fd313a23fb10800000000000000
+      internalID: 2013999849345653396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_28
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 200
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4b69811dc5cfb90800000000000000
+      internalID: -7206783250569186081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_29
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 200
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afbbadf7293d66a0800000000000000
+      internalID: -6454439847029653599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f797112eeda6f6310800000000000000
+      internalID: 1400455514643593599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_31
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 100
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac11093b4fda2e20800000000000000
+      internalID: 3326716788938448032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_32
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 100
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861dddcebf57f7f80800000000000000
+      internalID: -8106631079372402328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_33
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 100
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ab51732a431c950800000000000000
+      internalID: 6467508411194259971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_34
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 100
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10380455c79e9a040800000000000000
+      internalID: 4659512009706996481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bulk-hover-left_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 92
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de20cadae548acc10800000000000000
+      internalID: 2074616120533058285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8ef5b3655af4f4c4a8c276703be30122
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":8.0},"gridSpriteSize":{"x":92.0,"y":100.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      bulk-hover-left_0: -3874353800011814854
+      bulk-hover-left_1: 461134219464987832
+      bulk-hover-left_10: 8681619310936760778
+      bulk-hover-left_11: 1672125950804509324
+      bulk-hover-left_12: 7551817081112196795
+      bulk-hover-left_13: -9179386906745343963
+      bulk-hover-left_14: -5768424993358130638
+      bulk-hover-left_15: 75069779658152400
+      bulk-hover-left_16: 1774886384161540521
+      bulk-hover-left_17: 8346945754133157850
+      bulk-hover-left_18: -3083328416524959528
+      bulk-hover-left_19: 9043342649670473404
+      bulk-hover-left_2: 8103996889934463306
+      bulk-hover-left_20: 2057034476029791673
+      bulk-hover-left_21: -8412452925561661417
+      bulk-hover-left_22: -5256412429610528621
+      bulk-hover-left_23: -858846123301400053
+      bulk-hover-left_24: -2769944878376879481
+      bulk-hover-left_25: 5242418095980179237
+      bulk-hover-left_26: 3466792354801978458
+      bulk-hover-left_27: 2013999849345653396
+      bulk-hover-left_28: -7206783250569186081
+      bulk-hover-left_29: -6454439847029653599
+      bulk-hover-left_3: -3586396780112934901
+      bulk-hover-left_30: 1400455514643593599
+      bulk-hover-left_31: 3326716788938448032
+      bulk-hover-left_32: -8106631079372402328
+      bulk-hover-left_33: 6467508411194259971
+      bulk-hover-left_34: 4659512009706996481
+      bulk-hover-left_35: 2074616120533058285
+      bulk-hover-left_4: 1538345028537456978
+      bulk-hover-left_5: -2489654443823120297
+      bulk-hover-left_6: -3171613796328873238
+      bulk-hover-left_7: 7430235834937712250
+      bulk-hover-left_8: 232053815389139338
+      bulk-hover-left_9: 8614661540374583937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

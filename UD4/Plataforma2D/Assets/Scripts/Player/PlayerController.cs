@@ -103,7 +103,8 @@ public class PlayerController : MonoBehaviour {
             SetAnimation("isJumping");
             StartCoroutine(JumpLock());
 
-            AudioManager.Instance.PlayEffectPlayer("Jump", true);
+            if(AudioManager.Instance != null)
+                AudioManager.Instance.PlayEffectPlayer("Jump", true);
         }
 
         float colliderSizeY = gameObject.GetComponent<Collider2D>().bounds.size.y + offsetRaycast;
@@ -146,6 +147,7 @@ public class PlayerController : MonoBehaviour {
     }
 
     public void Die() {
+        SetAnimation("");
         anim.SetTrigger("IsDying");
         Vector2 bloodPos = transform.position;
 
@@ -166,14 +168,18 @@ public class PlayerController : MonoBehaviour {
                 break;
 
             case "Coin":
-                AudioManager.Instance.PlayEffect("Collect", false);
-                GameManager.Instance.AddPoint(1);
+                if(AudioManager.Instance != null)
+                    AudioManager.Instance.PlayEffect("Collect", false);
+                
+                if(GameManager.Instance != null)
+                    GameManager.Instance.AddPoint(1);
                 other.enabled = false;
                 Destroy(other.gameObject);
                 break;
 
             case "Key":
-                AudioManager.Instance.PlayEffect("Collect", false);
+                if(AudioManager.Instance != null)
+                    AudioManager.Instance.PlayEffect("Collect", false);
                 other.GetComponent<Key>().OpenDoor();
                 Destroy(other.gameObject);
                 break;
@@ -196,12 +202,14 @@ public class PlayerController : MonoBehaviour {
 
     private IEnumerator StarPowerUpTimer() {
         hasStarPower = true;
-        AudioManager.Instance.PlayMusic("StarMusic");
+        if(AudioManager.Instance != null)
+            AudioManager.Instance.PlayMusic("StarMusic");
 
         StartCoroutine(StarColors());
 
         yield return new WaitForSeconds(8.5f);
-        AudioManager.Instance.PlayMusic("GameMusic");
+        if(AudioManager.Instance != null)
+            AudioManager.Instance.PlayMusic("GameMusic");
         hasStarPower = false;
 
         sr.color = Color.white;
