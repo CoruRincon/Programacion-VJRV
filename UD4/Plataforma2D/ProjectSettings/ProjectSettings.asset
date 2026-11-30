@@ -12,19 +12,19 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: DefaultCompany
-  productName: Plataforma2D
-  defaultCursor: {fileID: 0}
+  companyName: ElCoru
+  productName: DerpyBro
+  defaultCursor: {fileID: 2800000, guid: ceaab7c35536ec2438318edad864c82b, type: 3}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 1, g: 1, b: 1, a: 1}
   m_ShowUnitySplashScreen: 1
   m_ShowUnitySplashLogo: 0
   m_SplashScreenOverlayOpacity: 1
-  m_SplashScreenAnimation: 1
+  m_SplashScreenAnimation: 2
   m_SplashScreenLogoStyle: 0
   m_SplashScreenDrawMode: 0
-  m_SplashScreenBackgroundAnimationZoom: 1
-  m_SplashScreenLogoAnimationZoom: 1
+  m_SplashScreenBackgroundAnimationZoom: 0
+  m_SplashScreenLogoAnimationZoom: 0.25
   m_SplashScreenBackgroundLandscapeAspect: 1
   m_SplashScreenBackgroundPortraitAspect: 1
   m_SplashScreenBackgroundLandscapeUvs:
@@ -41,6 +41,14 @@ PlayerSettings:
     height: 1
   m_SplashScreenLogos:
   - logo: {fileID: -121551292029773835, guid: 9867668e63f96d540a4ee90246da77d9, type: 3}
+    duration: 2
+  - logo: {fileID: 831589693537330357, guid: d90e7534585644d4d9ac275f852b7618, type: 3}
+    duration: 2
+  - logo: {fileID: 228833192774593585, guid: d90e7534585644d4d9ac275f852b7618, type: 3}
+    duration: 2
+  - logo: {fileID: -5496458196341362074, guid: d90e7534585644d4d9ac275f852b7618, type: 3}
+    duration: 2
+  - logo: {fileID: -4000984183105361624, guid: d90e7534585644d4d9ac275f852b7618, type: 3}
     duration: 2
   m_VirtualRealitySplashScreen: {fileID: 0}
   m_HolographicTrackingLossScreen: {fileID: 0}
@@ -301,7 +309,14 @@ PlayerSettings:
   AndroidAppBundleSizeToValidate: 150
   AndroidReportGooglePlayAppDependencies: 1
   androidSymbolsSizeThreshold: 800
-  m_BuildTargetIcons: []
+  m_BuildTargetIcons:
+  - m_BuildTarget: 
+    m_Icons:
+    - serializedVersion: 2
+      m_Icon: {fileID: 2800000, guid: c68059bbefa6699439ec61d8ef66686f, type: 3}
+      m_Width: 128
+      m_Height: 128
+      m_Kind: 0
   m_BuildTargetPlatformIcons:
   - m_BuildTarget: Android
     m_Icons:
@@ -398,6 +413,9 @@ PlayerSettings:
   m_BuildTargetBatching:
   - m_BuildTarget: Standalone
     m_StaticBatching: 1
+    m_DynamicBatching: 0
+  - m_BuildTarget: WebGL
+    m_StaticBatching: 0
     m_DynamicBatching: 0
   m_BuildTargetShaderSettings: []
   m_BuildTargetGraphicsJobs: []
