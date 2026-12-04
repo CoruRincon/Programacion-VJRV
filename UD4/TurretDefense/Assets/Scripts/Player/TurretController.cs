@@ -10,8 +10,11 @@ public class TurretController : MonoBehaviour {
     Vector2 mousePosition; // Para almacenar las coordenadas en píxeles del mouse
     Vector2 worldMousePosition; // Para almacenar las coordenadas equivalentes del mundo
 
+    private bool turretCanShoot;
 
     private void Update() {
+        turretCanShoot = GameObject.Find("GameManager").GetComponent<GameManager>().GetShootingStatus();
+
         // Obtenemos la posición del mouse (esto va dentro del Update)
         mousePosition = Input.mousePosition; // Coordenadas de pantalla
 
@@ -31,7 +34,7 @@ public class TurretController : MonoBehaviour {
 
         // Detectamos si se ha hecho click con el botón primario del ratón
         // En ese caso instanciamos la bala en la posición de spawn
-        if (Input.GetMouseButtonDown(0)) {
+        if (Input.GetMouseButtonDown(0) && turretCanShoot) {
             // Instanciamos la bala en la posición de spawn
             GameObject bullet = Instantiate(bulletPrefab, spawnPoint.transform);
             // Eliminamos la dependencia del objeto padre spawnPoint
@@ -39,6 +42,8 @@ public class TurretController : MonoBehaviour {
 
             bullet.GetComponent<Rigidbody2D>().linearVelocity = pointDirection.normalized * bulletSpeed;
         }
+
+        GameObject.Find("GameManager").GetComponent<GameManager>().EnableFire();
     }
 }
 

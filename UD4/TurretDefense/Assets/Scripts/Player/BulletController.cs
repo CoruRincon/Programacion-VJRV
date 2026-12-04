@@ -11,8 +11,13 @@ public class BulletController : MonoBehaviour
         Destroy(gameObject);
     }
 
-    private void OnCollisionEnter2D(Collision2D other) {
-        Destroy(gameObject);
+    private void OnTriggerEnter2D(Collider2D other) {
+
+        if (other != null)
+            if (other.CompareTag("Enemy")) {
+                GameObject.Find("SpawnPoint").GetComponent<Spawner>().IncreaseBugSpeed();
+                Destroy(gameObject);
+            }
     }
 
 }

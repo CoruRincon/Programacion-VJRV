@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - Bullet
+  - sawblade_item
+  - spikedball_item
+  - Enemy
   layers:
   - Default
   - TransparentFX
