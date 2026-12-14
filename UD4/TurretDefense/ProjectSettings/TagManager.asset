@@ -8,6 +8,9 @@ TagManager:
   - sawblade_item
   - spikedball_item
   - Enemy
+  - Trap
+  - SpikedballTrap
+  - SawTrap
   layers:
   - Default
   - TransparentFX
@@ -15,7 +18,7 @@ TagManager:
   - 
   - Water
   - UI
-  - 
+  - DroppedItems
   - 
   - 
   - 

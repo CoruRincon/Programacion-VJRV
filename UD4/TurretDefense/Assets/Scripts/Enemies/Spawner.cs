@@ -20,6 +20,10 @@ public class Spawner : MonoBehaviour
     [SerializeField]
     private float bugSpeedincrease;
 
+
+    [SerializeField]
+    bool destroyOnLeave = false;
+
     private float currentSpeed = 1.0f;
 
     void Start() {
@@ -38,6 +42,7 @@ public class Spawner : MonoBehaviour
             GameObject newEnemy = Instantiate(enemy, new Vector2(transform.localPosition.x, randomPosY), Quaternion.identity);
 
             newEnemy.GetComponent<BugMotion>().SetSpeed(currentSpeed);
+            newEnemy.GetComponent<BugMotion>().destroyOnLeave = destroyOnLeave;
 
             newEnemy.transform.SetParent(null); // Desvinculamos el enemigo del objeto padre
 
@@ -61,5 +66,6 @@ public class Spawner : MonoBehaviour
             Mathf.Clamp(currentSpeed += bugSpeedincrease, 0.0f, maxBugSpeedMultiplier);
         }
     }
+
 
 }

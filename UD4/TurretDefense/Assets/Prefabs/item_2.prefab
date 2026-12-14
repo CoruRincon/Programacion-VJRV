@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5499535426659548677}
   - component: {fileID: 4727050202129830294}
   - component: {fileID: 8889432221804004665}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: item_2
   m_TagString: sawblade_item
   m_Icon: {fileID: 0}

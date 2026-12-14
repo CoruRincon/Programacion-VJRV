@@ -17,6 +17,8 @@ public class BugMotion : MonoBehaviour {
 
     [SerializeField] float attackDelay = 0.68f;
 
+    public bool destroyOnLeave = false;
+
     // Variable privada para garantizar que una misma instancia del prefab
     // sólo sea capaz de lanzar una única corrutina WaitAndAttack() al mismo tiempo.
     bool executingCoroutine = false;
@@ -129,13 +131,29 @@ public class BugMotion : MonoBehaviour {
 
     }
 
+    private void OnCollisionEnter2D(Collision2D collision) {
+        if (collision == null) {
+            if (collision.collider.CompareTag("Trap")) {
+
+                // Se incrementa el número de muertes
+                GameObject.Find("GameManager").GetComponent<GameManager>().kills++;
+
+                // Se actualiza el texto
+                GameObject.Find("GameManager").GetComponent<GameManager>().UpdateKills();
+
+                // Se destruye el bicho
+                Destroy(gameObject);
+            }
+        }
+    }
+
     private void OnTriggerEnter2D(Collider2D collision) {
 
         // Si existe la colisión
         if (collision != null) {
 
             // Si la colisión es con la bala
-            if (collision.CompareTag("Bullet")) {
+            if (collision.CompareTag("Bullet") || collision.CompareTag("Trap")) {
 
                 // Se incrementa el número de muertes
                 GameObject.Find("GameManager").GetComponent<GameManager>().kills++;
@@ -154,6 +172,12 @@ public class BugMotion : MonoBehaviour {
 
     public void SetSpeed(float speed) {
         bugSpeed = bugSpeed * speed; 
+    }
+
+    private void OnBecameInvisible() {
+        if (destroyOnLeave) {
+            Destroy(gameObject, .5f);
+        }
     }
 
 }
