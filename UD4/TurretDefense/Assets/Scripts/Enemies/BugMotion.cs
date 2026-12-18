@@ -1,4 +1,5 @@
 using System.Collections;
+using TMPro;
 using UnityEngine;
 
 public class BugMotion : MonoBehaviour {
@@ -16,6 +17,8 @@ public class BugMotion : MonoBehaviour {
     [SerializeField] int damageValue = 1; // Cantidad de daño que hace el enemigo
 
     [SerializeField] float attackDelay = 0.68f;
+
+    [SerializeField] ParticleSystem deadParticles;
 
     public bool destroyOnLeave = false;
 
@@ -164,8 +167,18 @@ public class BugMotion : MonoBehaviour {
                 // Se llama al generador de objetos aleatorios
                 GameObject.Find("Instanciador").GetComponent<ItemCreator>().ItemGenerator(transform);
 
+                SetSpeed(0);
+
+                GetComponentInChildren<SpriteRenderer>().sortingOrder = 0;
+
+                GetComponent<Collider2D>().enabled = false;
+
+                deadParticles.Play();
+
+                AudioManager.Instance.PlayEffect("BulletImpact", false);
+
                 // Se destruye el bicho
-                Destroy(gameObject);
+                Destroy(gameObject, deadParticles.main.duration);
             }
         }
     }

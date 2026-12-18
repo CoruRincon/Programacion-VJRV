@@ -142,11 +142,15 @@ public class GameManager : MonoBehaviour
                                     Instantiate(itemButton_1, inventario.slots[i].transform, false);
                                     Destroy(hit.collider.gameObject); // Destruimos el objeto
                                     DisableFire();
-                                    dialoguesObject.SetActive(true); // Activamos los diálogos
-                                    if (spikedballsCollected == 0)
+                                    if (spikedballsCollected == 0) {
+                                        dialoguesObject.SetActive(true); // Activamos los diálogos
                                         GameObject.Find("DialogueSystem").GetComponent<DialogueController>().StartDialogue("spikedball_item");
+                                    }
 
                                     spikedballsCollected++;
+
+                                    AudioManager.Instance.PlayEffect("ItemPickup", false);
+
                                     break; // Salimos del bucle
                                 }
                             }
@@ -160,11 +164,15 @@ public class GameManager : MonoBehaviour
                                     Instantiate(itemButton_2, inventario.slots[i].transform, false);
                                     Destroy(hit.collider.gameObject); // Destruimos el objeto
                                     DisableFire();
-                                    dialoguesObject.SetActive(true); // Activamos los diálogos
-                                    if (sawsCollected == 0)
+                                    if (sawsCollected == 0) {
+                                        dialoguesObject.SetActive(true); // Activamos los diálogos
                                         GameObject.Find("DialogueSystem").GetComponent<DialogueController>().StartDialogue("sawblade_item");
+                                    }
 
                                     sawsCollected++;
+
+                                    AudioManager.Instance.PlayEffect("ItemPickup", false);
+
                                     break; // Salimos del bucle
                                 }
                             }
@@ -224,7 +232,8 @@ public class GameManager : MonoBehaviour
 
     public void TakeDamage(int damage) {
         life = Mathf.Clamp(life - damage, 0, maxLife);
-        if(life <= 0) {
+        AudioManager.Instance.PlayEffectPlayer("Damage", false);
+        if (life <= 0) {
             SetGameState(GameStates.AWAIT);
             SCManager.Instance.LoadScene("GameOver");
         }
@@ -242,7 +251,6 @@ public class GameManager : MonoBehaviour
         inventario.slots[1] = GameObject.Find("Slot_2");
 
         HPBar = GameObject.Find("Fill");
-        dialoguesObject = GameObject.FindFirstObjectByType<DialogueController>(FindObjectsInactive.Include).gameObject;
 
         if (GameObject.Find("Ammo").TryGetComponent<TextMeshProUGUI>(out TextMeshProUGUI foundTextoDisparos)) {
             textoDisparos = foundTextoDisparos;
@@ -255,6 +263,9 @@ public class GameManager : MonoBehaviour
         if(GameObject.Find("Time").TryGetComponent<TextMeshProUGUI>(out TextMeshProUGUI foundTextTime)) {
             textTime = foundTextTime;
         }
+
+        if(GameObject.FindFirstObjectByType<DialogueController>(FindObjectsInactive.Include) != null)
+            dialoguesObject = GameObject.FindFirstObjectByType<DialogueController>(FindObjectsInactive.Include).gameObject;
     }
 
 }

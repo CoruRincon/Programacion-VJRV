@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 5106934005225cc49b506f9711c22169
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3822379315886523921
+    second: GameLogo_0
+  - first:
+      213: -1146488530801002513
+    second: GameLogo_1
+  - first:
+      213: -7408072029991327865
+    second: GameLogo_2
+  - first:
+      213: 7277369421792613985
+    second: GameLogo_3
+  - first:
+      213: -2712676717998629552
+    second: GameLogo_4
+  - first:
+      213: 623249230409936151
+    second: GameLogo_5
+  - first:
+      213: -3115230929892105557
+    second: GameLogo_6
+  - first:
+      213: -6507634874698553645
+    second: GameLogo_7
+  - first:
+      213: -4283790677289926082
+    second: GameLogo_8
+  - first:
+      213: -2894837017436526505
+    second: GameLogo_9
+  - first:
+      213: -3753540971368207977
+    second: GameLogo_10
+  - first:
+      213: 8030189113689626370
+    second: GameLogo_11
+  - first:
+      213: 5588087292870723338
+    second: GameLogo_12
+  - first:
+      213: 8964459063140251522
+    second: GameLogo_13
+  - first:
+      213: 1070197493660974498
+    second: GameLogo_14
+  - first:
+      213: 5354916520085753893
+    second: GameLogo_15
+  - first:
+      213: 1009214951089339121
+    second: GameLogo_16
+  - first:
+      213: -5922037090741443294
+    second: GameLogo_17
+  - first:
+      213: 7109624089127887867
+    second: GameLogo_18
+  - first:
+      213: 4762280137669505712
+    second: GameLogo_19
+  - first:
+      213: -6717749005631954595
+    second: GameLogo_20
+  - first:
+      213: -4734466863086952109
+    second: GameLogo_21
+  - first:
+      213: 736969384459722918
+    second: GameLogo_22
+  - first:
+      213: 2925804470161349859
+    second: GameLogo_23
+  - first:
+      213: 1923792045684634231
+    second: GameLogo_24
+  - first:
+      213: 3343992594417010401
+    second: GameLogo_25
+  - first:
+      213: -3888023204309469861
+    second: GameLogo_26
+  - first:
+      213: 1286433599957398483
+    second: GameLogo_27
+  - first:
+      213: 3936684538918747231
+    second: GameLogo_28
+  - first:
+      213: -4566635407154579906
+    second: GameLogo_29
+  - first:
+      213: 2984030495840126596
+    second: GameLogo_30
+  - first:
+      213: 7713272738542943730
+    second: GameLogo_31
+  - first:
+      213: 7444159730966379064
+    second: GameLogo_32
+  - first:
+      213: -2743714114912549929
+    second: GameLogo_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 108
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GameLogo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 590
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11687386cb1db0530800000000000000
+      internalID: 3822379315886523921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_1
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 261
+        width: 285
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7fb8e61cad610f0800000000000000
+      internalID: -1146488530801002513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_2
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 263
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7872cd50dbd313990800000000000000
+      internalID: -7408072029991327865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_3
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 145
+        width: 417
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1661d359ee86ef460800000000000000
+      internalID: 7277369421792613985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_4
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 76
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d1839b5e2aa5ad0800000000000000
+      internalID: -2712676717998629552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_5
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 75
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71dae197fd936a800800000000000000
+      internalID: 623249230409936151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_6
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 75
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2a87679f974c4d0800000000000000
+      internalID: -3115230929892105557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_7
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 76
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d626a57f8c30b5a0800000000000000
+      internalID: -6507634874698553645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_8
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 75
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e320104531bec84c0800000000000000
+      internalID: -4283790677289926082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_9
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 75
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7586b05f11973d7d0800000000000000
+      internalID: -2894837017436526505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_10
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 76
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79929b7af5eb8ebc0800000000000000
+      internalID: -3753540971368207977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_11
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 75
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207dda00476f07f60800000000000000
+      internalID: 8030189113689626370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_12
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 76
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a070f6139cfdc8d40800000000000000
+      internalID: 5588087292870723338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_13
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 75
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287710ea508286c70800000000000000
+      internalID: 8964459063140251522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_14
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 76
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adfc2943fa1ade00800000000000000
+      internalID: 1070197493660974498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_15
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 76
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5201595143c705a40800000000000000
+      internalID: 5354916520085753893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_16
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 76
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa71b5a6a3710e00800000000000000
+      internalID: 1009214951089339121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_17
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 76
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2252bab64a2b0dda0800000000000000
+      internalID: -5922037090741443294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_18
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 31
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3270fc0757aa260800000000000000
+      internalID: 7109624089127887867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_19
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 31
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b270b6bd84071240800000000000000
+      internalID: 4762280137669505712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_20
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 31
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51e21d1fd2c5c2a0800000000000000
+      internalID: -6717749005631954595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_21
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 30
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35128d8e87bcb4eb0800000000000000
+      internalID: -4734466863086952109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_22
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 31
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a06f0320cd3a3a00800000000000000
+      internalID: 736969384459722918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_23
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 30
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec973ef9ab8a9820800000000000000
+      internalID: 2925804470161349859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_24
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 30
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77231c04caea2ba10800000000000000
+      internalID: 1923792045684634231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_25
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 30
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e643c12c8f386e20800000000000000
+      internalID: 3343992594417010401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_26
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 31
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5578acce77fa0ac0800000000000000
+      internalID: -3888023204309469861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_27
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 31
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d376981b845ad110800000000000000
+      internalID: 1286433599957398483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_28
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 31
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c360f0bb9e1a630800000000000000
+      internalID: 3936684538918747231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_29
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 31
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3674d1da4d00a0c0800000000000000
+      internalID: -4566635407154579906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_30
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 30
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486cb770de7696920800000000000000
+      internalID: 2984030495840126596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_31
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 30
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd7e8460bc0b0b60800000000000000
+      internalID: 7713272738542943730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_32
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 31
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ab48f95d7fe4760800000000000000
+      internalID: 7444159730966379064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GameLogo_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 31
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d3896f9c8e5ce9d0800000000000000
+      internalID: -2743714114912549929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GameLogo_0: 3822379315886523921
+      GameLogo_1: -1146488530801002513
+      GameLogo_10: -3753540971368207977
+      GameLogo_11: 8030189113689626370
+      GameLogo_12: 5588087292870723338
+      GameLogo_13: 8964459063140251522
+      GameLogo_14: 1070197493660974498
+      GameLogo_15: 5354916520085753893
+      GameLogo_16: 1009214951089339121
+      GameLogo_17: -5922037090741443294
+      GameLogo_18: 7109624089127887867
+      GameLogo_19: 4762280137669505712
+      GameLogo_2: -7408072029991327865
+      GameLogo_20: -6717749005631954595
+      GameLogo_21: -4734466863086952109
+      GameLogo_22: 736969384459722918
+      GameLogo_23: 2925804470161349859
+      GameLogo_24: 1923792045684634231
+      GameLogo_25: 3343992594417010401
+      GameLogo_26: -3888023204309469861
+      GameLogo_27: 1286433599957398483
+      GameLogo_28: 3936684538918747231
+      GameLogo_29: -4566635407154579906
+      GameLogo_3: 7277369421792613985
+      GameLogo_30: 2984030495840126596
+      GameLogo_31: 7713272738542943730
+      GameLogo_32: 7444159730966379064
+      GameLogo_33: -2743714114912549929
+      GameLogo_4: -2712676717998629552
+      GameLogo_5: 623249230409936151
+      GameLogo_6: -3115230929892105557
+      GameLogo_7: -6507634874698553645
+      GameLogo_8: -4283790677289926082
+      GameLogo_9: -2894837017436526505
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

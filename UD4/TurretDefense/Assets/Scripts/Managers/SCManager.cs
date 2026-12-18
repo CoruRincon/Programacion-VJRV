@@ -49,10 +49,12 @@ public class SCManager : MonoBehaviour {
 
         if (sceneName == "MainMenu") {
             GameManager.Instance.SetGameState(GameManager.GameStates.MENU);
+            AudioManager.Instance.PlayMusic("MenuMusic");
         }
 
         if (sceneName == "Game") {
             GameManager.Instance.InitializeGame();
+            AudioManager.Instance.PlayMusic("GameMusic");
         }
         
         if (sceneName == "GameOver") {

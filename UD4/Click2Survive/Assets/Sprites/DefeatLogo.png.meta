@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: ef9aa2f0e3d9832448f9b0464192e925
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7812005397105370062
+    second: DefeatLogo_0
+  - first:
+      213: -6894707194936683922
+    second: DefeatLogo_1
+  - first:
+      213: -5966112242855750368
+    second: DefeatLogo_2
+  - first:
+      213: -3742773526123205710
+    second: DefeatLogo_3
+  - first:
+      213: 3697171196158176993
+    second: DefeatLogo_4
+  - first:
+      213: 3110000916833442325
+    second: DefeatLogo_5
+  - first:
+      213: 8077492018772977092
+    second: DefeatLogo_6
+  - first:
+      213: -3554866298781973558
+    second: DefeatLogo_7
+  - first:
+      213: -6592747331367736738
+    second: DefeatLogo_8
+  - first:
+      213: 6924261986587378237
+    second: DefeatLogo_9
+  - first:
+      213: -334317062107807512
+    second: DefeatLogo_10
+  - first:
+      213: -8765824264122226353
+    second: DefeatLogo_11
+  - first:
+      213: 5326776953205991839
+    second: DefeatLogo_12
+  - first:
+      213: 182894153561939236
+    second: DefeatLogo_13
+  - first:
+      213: -1795947204994428640
+    second: DefeatLogo_14
+  - first:
+      213: -3139195048327963413
+    second: DefeatLogo_15
+  - first:
+      213: 2829123057771338508
+    second: DefeatLogo_16
+  - first:
+      213: -2185244555451742861
+    second: DefeatLogo_17
+  - first:
+      213: 8538437179648373044
+    second: DefeatLogo_18
+  - first:
+      213: -750972875666989038
+    second: DefeatLogo_19
+  - first:
+      213: -7597192203154810709
+    second: DefeatLogo_20
+  - first:
+      213: 1171132153916524874
+    second: DefeatLogo_21
+  - first:
+      213: -1572752314734203824
+    second: DefeatLogo_22
+  - first:
+      213: -8809726322479369554
+    second: DefeatLogo_23
+  - first:
+      213: -329815419032490022
+    second: DefeatLogo_24
+  - first:
+      213: 149896518327148468
+    second: DefeatLogo_25
+  - first:
+      213: -9016153966898621662
+    second: DefeatLogo_26
+  - first:
+      213: 518829070319291770
+    second: DefeatLogo_27
+  - first:
+      213: -2496491622098992806
+    second: DefeatLogo_28
+  - first:
+      213: 6855019300818847670
+    second: DefeatLogo_29
+  - first:
+      213: 5876521897739239323
+    second: DefeatLogo_30
+  - first:
+      213: -7728982747813680036
+    second: DefeatLogo_31
+  - first:
+      213: -6433065069813453507
+    second: DefeatLogo_32
+  - first:
+      213: -5910745161603978080
+    second: DefeatLogo_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 108
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DefeatLogo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 590
+        height: 594
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c991a2b7e269390800000000000000
+      internalID: -7812005397105370062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_1
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 380
+        width: 285
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62187ff5541150a0800000000000000
+      internalID: -6894707194936683922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_2
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 382
+        width: 72
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0255972668c143da0800000000000000
+      internalID: -5966112242855750368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_3
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 264
+        width: 417
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bba0bcde4ffe0cc0800000000000000
+      internalID: -3742773526123205710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_4
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 195
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee60dc4d9dfe4330800000000000000
+      internalID: 3697171196158176993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_5
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 194
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a1ffa3b51f82b20800000000000000
+      internalID: 3110000916833442325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_6
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 194
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c52407d134091070800000000000000
+      internalID: 8077492018772977092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_7
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 195
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3c71d8fe39aaec0800000000000000
+      internalID: -3554866298781973558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_8
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 194
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5aebe36b3bd184a0800000000000000
+      internalID: -6592747331367736738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_9
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 194
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32084a279be71060800000000000000
+      internalID: 6924261986587378237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_10
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 195
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e046be37644c5bf0800000000000000
+      internalID: -334317062107807512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_11
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 194
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49ae7d6649895680800000000000000
+      internalID: -8765824264122226353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_12
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 195
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99a49d9a638ce940800000000000000
+      internalID: 5326776953205991839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_13
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 194
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d1e8e7345c98200800000000000000
+      internalID: 182894153561939236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_14
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 195
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02193fa48838317e0800000000000000
+      internalID: -1795947204994428640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_15
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 195
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec1fb75cb65f64d0800000000000000
+      internalID: -3139195048327963413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_16
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 195
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bd3548e60134720800000000000000
+      internalID: 2829123057771338508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_17
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 195
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37541fc97a37ca1e0800000000000000
+      internalID: -2185244555451742861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_18
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 150
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431fde5506f9e7670800000000000000
+      internalID: 8538437179648373044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_19
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 150
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2106aedf5220495f0800000000000000
+      internalID: -750972875666989038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_20
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 150
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8179061f9519690800000000000000
+      internalID: -7597192203154810709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_21
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 149
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a498b333d72b04010800000000000000
+      internalID: 1171132153916524874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_22
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 150
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c28904a167c2ae0800000000000000
+      internalID: -1572752314734203824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_23
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 149
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2753ce5909db580800000000000000
+      internalID: -8809726322479369554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_24
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 149
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf2f13bf924c6bf0800000000000000
+      internalID: -329815419032490022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_25
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 149
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf15f7d61a841200800000000000000
+      internalID: 149896518327148468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_26
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 150
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22357ca9cbf20e280800000000000000
+      internalID: -9016153966898621662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_27
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 150
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d07836a40433700800000000000000
+      internalID: 518829070319291770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_28
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 150
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a510d00c81eaa5dd0800000000000000
+      internalID: -2496491622098992806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_29
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 150
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b701c11cbbe12f50800000000000000
+      internalID: 6855019300818847670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_30
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 149
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f3d85e7899d8150800000000000000
+      internalID: 5876521897739239323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_31
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 149
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c617904232db490800000000000000
+      internalID: -7728982747813680036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_32
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 150
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dabc0276929b6a0800000000000000
+      internalID: -6433065069813453507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DefeatLogo_33
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 150
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac6cbc8790d8fda0800000000000000
+      internalID: -5910745161603978080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DefeatLogo_0: -7812005397105370062
+      DefeatLogo_1: -6894707194936683922
+      DefeatLogo_10: -334317062107807512
+      DefeatLogo_11: -8765824264122226353
+      DefeatLogo_12: 5326776953205991839
+      DefeatLogo_13: 182894153561939236
+      DefeatLogo_14: -1795947204994428640
+      DefeatLogo_15: -3139195048327963413
+      DefeatLogo_16: 2829123057771338508
+      DefeatLogo_17: -2185244555451742861
+      DefeatLogo_18: 8538437179648373044
+      DefeatLogo_19: -750972875666989038
+      DefeatLogo_2: -5966112242855750368
+      DefeatLogo_20: -7597192203154810709
+      DefeatLogo_21: 1171132153916524874
+      DefeatLogo_22: -1572752314734203824
+      DefeatLogo_23: -8809726322479369554
+      DefeatLogo_24: -329815419032490022
+      DefeatLogo_25: 149896518327148468
+      DefeatLogo_26: -9016153966898621662
+      DefeatLogo_27: 518829070319291770
+      DefeatLogo_28: -2496491622098992806
+      DefeatLogo_29: 6855019300818847670
+      DefeatLogo_3: -3742773526123205710
+      DefeatLogo_30: 5876521897739239323
+      DefeatLogo_31: -7728982747813680036
+      DefeatLogo_32: -6433065069813453507
+      DefeatLogo_33: -5910745161603978080
+      DefeatLogo_4: 3697171196158176993
+      DefeatLogo_5: 3110000916833442325
+      DefeatLogo_6: 8077492018772977092
+      DefeatLogo_7: -3554866298781973558
+      DefeatLogo_8: -6592747331367736738
+      DefeatLogo_9: 6924261986587378237
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

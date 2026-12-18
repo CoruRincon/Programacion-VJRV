@@ -597,7 +597,7 @@ Transform:
   m_GameObject: {fileID: 578314902}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.14025, y: -2.17082, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -605,7 +605,7 @@ Transform:
   - {fileID: 480377764}
   - {fileID: 589757471}
   - {fileID: 1671056296}
-  m_Father: {fileID: 734927873}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &589757471 stripped
 Transform:
@@ -728,7 +728,6 @@ Transform:
   - {fileID: 2063779911}
   - {fileID: 126092445}
   - {fileID: 1695083359}
-  - {fileID: 578314903}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &739866437
@@ -2427,7 +2426,7 @@ MonoBehaviour:
   enemy: {fileID: 6472733045329909947, guid: eb483771ea7269840b7ec27a64fd2081, type: 3}
   timeBetweenGenerations: 1
   spawnLineLength: 2
-  minTimeBetweenGenerations: 0.15
+  minTimeBetweenGenerations: 0.25
   spawnRateIncrease: 0.1
   maxBugSpeedMultiplier: 4
   bugSpeedincrease: 0.2
@@ -2796,5 +2795,6 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 734927873}
+  - {fileID: 578314903}
   - {fileID: 1021697078}
   - {fileID: 978780725}

@@ -14,6 +14,7 @@ public class ItemActions : MonoBehaviour {
         // OJO al nombre que le hayas puesto a la etiqueta de tu prefab
         if (GameObject.FindGameObjectWithTag("SpikedballTrap") == null) {
             Instantiate(spikedballTrap);
+            AudioManager.Instance.PlayEffect("Trap", false);
             Destroy(this.gameObject); // Destruimos el botón
         }
     }
@@ -24,6 +25,7 @@ public class ItemActions : MonoBehaviour {
         // OJO al nombre que le hayas puesto a la etiqueta de tu prefab
         if (GameObject.FindGameObjectWithTag("SawTrap") == null) {
             Instantiate(sawTrap);
+            AudioManager.Instance.PlayEffect("Trap", false);
             Destroy(this.gameObject); // Destruimos el botón
         }
     }

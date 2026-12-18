@@ -41,6 +41,9 @@ public class TurretController : MonoBehaviour {
             bullet.transform.SetParent(null);
 
             bullet.GetComponent<Rigidbody2D>().linearVelocity = pointDirection.normalized * bulletSpeed;
+
+
+            AudioManager.Instance.PlayEffect("Shoot", false);
         }
 
         GameObject.Find("GameManager").GetComponent<GameManager>().EnableFire();
